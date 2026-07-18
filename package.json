@@ -1,0 +1,21 @@
+{
+  "name": "devops",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "run": "node index.js",
+    "test":"test index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/raphael437/devops-pipelines.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/raphael437/devops-pipelines/issues"
+  },
+  "homepage": "https://github.com/raphael437/devops-pipelines#readme",
+  "description": ""
+}
